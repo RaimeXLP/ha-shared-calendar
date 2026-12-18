@@ -1,0 +1,79 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful",
+      "reconfigure_successful": "Re-configuration was successful"
+    },
+    "create_entry": {
+      "default": "Successfully authenticated"
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error"
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "Authentication expired for {name}",
+        "description": "The password for {username} is invalid.",
+        "data": {
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "description": "Update the connection for {username}.",
+        "data": {
+          "password": "Password",
+          "url": "URL",
+          "verify_ssl": "Verify SSL certificate"
+        },
+        "data_description": {
+          "password": "Enter the password for {username} again. Leave it empty only if the server needs no password.",
+          "url": "The address of the CalDAV server, e.g. {example_url}",
+          "verify_ssl": "Only turn this off if the server's certificate cannot be verified."
+        }
+      },
+      "user": {
+        "description": "Sign in to the CalDAV server that holds the calendars.",
+        "data": {
+          "password": "Password",
+          "url": "URL",
+          "username": "Username",
+          "verify_ssl": "Verify SSL certificate"
+        },
+        "data_description": {
+          "password": "Use an app password if the server offers one.",
+          "url": "The address of the CalDAV server, e.g. {example_url}",
+          "verify_ssl": "Only turn this off if the server's certificate cannot be verified."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "unexpected_response": {
+      "message": "Unexpected response from the calendar server"
+    },
+    "event_changed": {
+      "message": "The event was changed elsewhere in the meantime. Please open it again."
+    },
+    "event_not_found": {
+      "message": "The event no longer exists on the calendar server."
+    },
+    "request_error": {
+      "message": "The calendar server could not be reached or refused the change."
+    },
+    "occurrence_not_supported": {
+      "message": "A repeating event can only be changed or deleted as a whole series here."
+    },
+    "rule_not_supported": {
+      "message": "How this event repeats can only be changed in the calendar app."
+    },
+    "day_not_supported": {
+      "message": "This series can only be moved to another day in the calendar app."
+    },
+    "all_day_change_not_supported": {
+      "message": "A series can only be switched between all-day and timed in the calendar app."
+    }
+  }
+}

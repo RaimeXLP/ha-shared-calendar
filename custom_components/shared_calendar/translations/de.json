@@ -1,0 +1,79 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Das Konto ist bereits eingerichtet",
+      "reauth_successful": "Die erneute Anmeldung war erfolgreich",
+      "reconfigure_successful": "Die Verbindung wurde geändert"
+    },
+    "create_entry": {
+      "default": "Erfolgreich angemeldet"
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen",
+      "invalid_auth": "Anmeldung fehlgeschlagen",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "Anmeldung für {name} abgelaufen",
+        "description": "Das Passwort für {username} ist ungültig.",
+        "data": {
+          "password": "Passwort"
+        }
+      },
+      "reconfigure": {
+        "description": "Verbindung für {username} ändern.",
+        "data": {
+          "password": "Passwort",
+          "url": "URL",
+          "verify_ssl": "SSL-Zertifikat überprüfen"
+        },
+        "data_description": {
+          "password": "Das Passwort für {username} erneut eingeben. Nur leer lassen, wenn der Server keines braucht.",
+          "url": "Die Adresse des CalDAV-Servers, z. B. {example_url}",
+          "verify_ssl": "Nur ausschalten, wenn sich das Zertifikat des Servers nicht prüfen lässt."
+        }
+      },
+      "user": {
+        "description": "Beim CalDAV-Server anmelden, auf dem die Kalender liegen.",
+        "data": {
+          "password": "Passwort",
+          "url": "URL",
+          "username": "Benutzername",
+          "verify_ssl": "SSL-Zertifikat überprüfen"
+        },
+        "data_description": {
+          "password": "Wenn der Server App-Passwörter anbietet, eines davon verwenden.",
+          "url": "Die Adresse des CalDAV-Servers, z. B. {example_url}",
+          "verify_ssl": "Nur ausschalten, wenn sich das Zertifikat des Servers nicht prüfen lässt."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "unexpected_response": {
+      "message": "Unerwartete Antwort des Kalenderservers"
+    },
+    "event_changed": {
+      "message": "Der Termin wurde inzwischen woanders geändert. Bitte noch einmal öffnen."
+    },
+    "event_not_found": {
+      "message": "Den Termin gibt es auf dem Kalenderserver nicht mehr."
+    },
+    "request_error": {
+      "message": "Der Kalenderserver ist nicht erreichbar oder hat die Änderung abgelehnt."
+    },
+    "occurrence_not_supported": {
+      "message": "Wiederkehrende Termine lassen sich hier nur als ganze Serie ändern oder löschen."
+    },
+    "rule_not_supported": {
+      "message": "Wie sich der Termin wiederholt, lässt sich nur in der Kalender-App ändern."
+    },
+    "day_not_supported": {
+      "message": "Diese Serie lässt sich nur in der Kalender-App auf einen anderen Tag verschieben."
+    },
+    "all_day_change_not_supported": {
+      "message": "Zwischen ganztägig und Uhrzeit lässt sich eine Serie nur in der Kalender-App umstellen."
+    }
+  }
+}

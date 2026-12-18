@@ -1,0 +1,8 @@
+homeassistant==2026.12.2
+pytest
+pytest-asyncio
+caldav==3.7.0a0
+icalendar==6.3.1
+vobject==0.9.9
+radicale==3.9.3
+ruff
